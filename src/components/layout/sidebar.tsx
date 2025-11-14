@@ -22,6 +22,8 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
   SidebarFooter,
+  SidebarRail,
+  SidebarTrigger,
 } from "@/components/ui/sidebar";
 
 const menuItems = [
@@ -39,11 +41,13 @@ export function AppSidebar() {
 
   return (
     <Sidebar>
+      <SidebarRail />
         <SidebarHeader>
             <div className="flex items-center gap-2 p-2">
                 <BarChart3 className="w-8 h-8 text-primary" />
                 <h1 className="text-xl font-headline font-semibold text-primary-foreground group-data-[collapsible=icon]:hidden">CommerceAI</h1>
             </div>
+            <SidebarTrigger className="absolute right-0 top-3 md:hidden" />
         </SidebarHeader>
         <SidebarContent>
             <SidebarMenu>
